@@ -1,0 +1,3 @@
+numpy
+matplotlib
+pythia8mc
